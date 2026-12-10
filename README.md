@@ -30,6 +30,12 @@
 
 ![桌面懸浮泡泡與迷你對話窗](images/float.png)
 
+## 即將推出
+
+**多帳號協作** — 讓你的 Muse 們不再單打獨鬥。
+
+下一個大版本（v1.0.0）籌備中，敬請期待。
+
 ## 下載與安裝
 
 到 [Releases](../../releases) 下載最新版 `Muse-Command-Center-Setup-*.exe` 安裝即可（per-user 安裝，不需管理員權限）。Windows SmartScreen 若跳警告，按「更多資訊 → 仍要執行」。
