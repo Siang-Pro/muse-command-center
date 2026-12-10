@@ -1,0 +1,10 @@
+Muse指揮中心｜SiangPro www.siang.pro
+Copyright © 2026 SiangPro (https://siang.pro). All rights reserved.
+
+本軟體為專有軟體，著作權歸 SiangPro 所有。
+
+1. 本軟體僅供個人使用，不得未經授權複製、散布、販售或公開提供下載。
+2. 禁止對本軟體進行反編譯、逆向工程、修改或製作衍生版本。
+3. 禁止移除、遮蔽或更改本軟體中之作者屬名、商標與版權聲明（包含但不限於程式名稱「Muse指揮中心｜SiangPro www.siang.pro」）。
+4. 本軟體按「現況」提供，不附任何明示或默示之保證；因使用本軟體所生之損害，作者不負賠償責任。
+5. 本軟體為非官方工具，與 Anthropic、Meta 無關；使用時請遵守 muse.ai 之服務條款。
